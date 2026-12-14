@@ -1,0 +1,14 @@
+{
+  "name": "JAPEN - 여행쓰기",
+  "short_name": "JAPEN",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8f1",
+  "theme_color": "#fff8f1",
+  "icons": [
+    { "src": "japen-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "japen-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
